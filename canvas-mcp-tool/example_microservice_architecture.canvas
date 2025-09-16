@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "af16df0c-ff0b-4ddd-b177-e2eec32db670",
+      "type": "text",
+      "x": 548.2535003698055,
+      "y": 334.6562565947987,
+      "width": 250,
+      "height": 100,
+      "text": "微服务架构",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "687f85c8-b17f-40ac-8e56-9cf7aa036694",
+      "type": "text",
+      "x": 464.14009118772384,
+      "y": 414.99494426723294,
+      "width": 250,
+      "height": 100,
+      "text": "前端层",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "0f038181-fb37-410c-ba9c-eb239d181269",
+      "type": "text",
+      "x": 337.1674631092896,
+      "y": 409.39614465448534,
+      "width": 250,
+      "height": 100,
+      "text": "API网关",
+      "color": "#45B7D1"
+    },
+    {
+      "id": "59201a04-850e-47e4-a567-7e912581dc16",
+      "type": "text",
+      "x": 273.8438912077833,
+      "y": 299.71650080433585,
+      "width": 250,
+      "height": 100,
+      "text": "微服务层",
+      "color": "#96CEB4"
+    },
+    {
+      "id": "7878ec9d-2112-49c0-9b62-edac8afc53b0",
+      "type": "text",
+      "x": 332.4815025516624,
+      "y": 186.95557949676444,
+      "width": 250,
+      "height": 100,
+      "text": "数据层",
+      "color": "#FFEAA7"
+    },
+    {
+      "id": "f664cc01-b13a-4c6f-9803-51f1f4519830",
+      "type": "text",
+      "x": 444.1135515737349,
+      "y": 154.28057418238316,
+      "width": 250,
+      "height": 100,
+      "text": "基础设施",
+      "color": "#DDA0DD"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1d696fbf-6245-48cf-8f32-759b32535ce7",
+      "fromNode": "af16df0c-ff0b-4ddd-b177-e2eec32db670",
+      "toNode": "687f85c8-b17f-40ac-8e56-9cf7aa036694",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "01e66652-6958-40c2-974c-f2a8d4c2d8ca",
+      "fromNode": "687f85c8-b17f-40ac-8e56-9cf7aa036694",
+      "toNode": "0f038181-fb37-410c-ba9c-eb239d181269",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "3a61b5f5-9023-4636-99e1-3e0162e01141",
+      "fromNode": "0f038181-fb37-410c-ba9c-eb239d181269",
+      "toNode": "59201a04-850e-47e4-a567-7e912581dc16",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "47bf6283-25ce-43d1-8e6c-6d3c08ff6338",
+      "fromNode": "59201a04-850e-47e4-a567-7e912581dc16",
+      "toNode": "7878ec9d-2112-49c0-9b62-edac8afc53b0",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "4b64727e-783f-4e81-9549-d26136782796",
+      "fromNode": "7878ec9d-2112-49c0-9b62-edac8afc53b0",
+      "toNode": "f664cc01-b13a-4c6f-9803-51f1f4519830",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    }
+  ]
+}

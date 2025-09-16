@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "88ed05d0-e156-4e0e-bad0-659362e4cb23",
+      "type": "text",
+      "x": 150,
+      "y": 100,
+      "width": 250,
+      "height": 100,
+      "text": "项目管理流程",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "3553a03c-4a70-47d3-ad2e-699539be8cc3",
+      "type": "text",
+      "x": 150,
+      "y": 220,
+      "width": 250,
+      "height": 100,
+      "text": "项目启动",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "82701e8d-a7bc-4192-b281-3419ded0ff72",
+      "type": "text",
+      "x": 150,
+      "y": 340,
+      "width": 250,
+      "height": 100,
+      "text": "需求收集",
+      "color": "#45B7D1"
+    },
+    {
+      "id": "de7768e3-9d3f-482e-8c88-45fb674ea5fb",
+      "type": "text",
+      "x": 150,
+      "y": 460,
+      "width": 250,
+      "height": 100,
+      "text": "项目规划",
+      "color": "#96CEB4"
+    },
+    {
+      "id": "67b0c3a8-6b34-470a-8b86-7dcacc395e04",
+      "type": "text",
+      "x": 150,
+      "y": 580,
+      "width": 250,
+      "height": 100,
+      "text": "执行监控",
+      "color": "#FFEAA7"
+    },
+    {
+      "id": "9520eb6e-53af-49cf-b918-fae0206d141b",
+      "type": "text",
+      "x": 150,
+      "y": 700,
+      "width": 250,
+      "height": 100,
+      "text": "项目交付",
+      "color": "#DDA0DD"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1bb6c15c-f207-45a9-a883-329691a3f1de",
+      "fromNode": "88ed05d0-e156-4e0e-bad0-659362e4cb23",
+      "toNode": "3553a03c-4a70-47d3-ad2e-699539be8cc3",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "5d90bdd4-be89-4487-bd5e-e4db0eab0b7b",
+      "fromNode": "3553a03c-4a70-47d3-ad2e-699539be8cc3",
+      "toNode": "82701e8d-a7bc-4192-b281-3419ded0ff72",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "cb3559e5-1578-43ed-9e40-43fdab6ddb2e",
+      "fromNode": "82701e8d-a7bc-4192-b281-3419ded0ff72",
+      "toNode": "de7768e3-9d3f-482e-8c88-45fb674ea5fb",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "a57166bc-8813-477c-9a76-dad366371174",
+      "fromNode": "de7768e3-9d3f-482e-8c88-45fb674ea5fb",
+      "toNode": "67b0c3a8-6b34-470a-8b86-7dcacc395e04",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    },
+    {
+      "id": "4b10b011-f850-4601-9757-6ed48e12d5ab",
+      "fromNode": "67b0c3a8-6b34-470a-8b86-7dcacc395e04",
+      "toNode": "9520eb6e-53af-49cf-b918-fae0206d141b",
+      "fromSide": "right",
+      "toSide": "left",
+      "color": "1",
+      "label": "sequence"
+    }
+  ]
+}

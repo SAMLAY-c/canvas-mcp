@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <h3>智能监控助手</h3>
+    
+    <!-- Gemini API 配置 -->
+    <div class="config-section">
+        <label for="api-key">Gemini API 密钥:</label>
+        <input type="password" id="api-key" placeholder="输入你的API密钥">
+        <button id="save-api-btn">保存密钥</button>
+        <span id="api-status" class="status-text"></span>
+    </div>
+    
+    <hr>
+    
+    <!-- 监控控制 -->
+    <button id="select-area-btn">设置监控区域</button>
+    <button id="toggle-monitor-btn">开始监控</button>
+    <p id="status-text">状态：已停止</p>
+    
+    <!-- 统计信息 -->
+    <div class="stats-section">
+        <small id="stats-text">检测次数: 0 | AI分析: 0</small>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

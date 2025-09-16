@@ -1,0 +1,17 @@
+#selection-overlay-ext {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 2147483646; /* A very high z-index */
+    cursor: crosshair;
+}
+
+#selection-box-ext {
+    position: fixed;
+    border: 2px dashed #fff;
+    background-color: rgba(255, 255, 255, 0.2);
+    z-index: 2147483647; /* Higher than overlay */
+}

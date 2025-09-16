@@ -1,0 +1,88 @@
+body {
+    font-family: sans-serif;
+    width: 280px;
+    padding: 10px;
+    text-align: center;
+}
+
+.config-section {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.config-section label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.config-section input {
+    width: calc(100% - 80px);
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.config-section button {
+    width: 70px;
+    padding: 6px;
+    margin-left: 5px;
+    vertical-align: top;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+button:active {
+    background-color: #e0e0e0;
+}
+
+#status-text {
+    font-size: 12px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.status-text {
+    font-size: 11px;
+    color: #666;
+    margin-left: 5px;
+}
+
+.status-text.success {
+    color: #4CAF50;
+}
+
+.status-text.error {
+    color: #f44336;
+}
+
+.stats-section {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+#stats-text {
+    color: #888;
+    font-size: 11px;
+}
